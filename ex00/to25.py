@@ -1,0 +1,8 @@
+number = int(input("enter a number less than 25\n"))
+
+if number > 25:
+    print("error")
+else:
+    while number <=25:
+        print("inside the loop, my veriable is", number)
+        number += 1
